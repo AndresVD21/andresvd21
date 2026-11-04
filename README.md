@@ -15,10 +15,6 @@ Nice to meet you! I'm Andrés from Colombia 🇨🇴, Frontend developer who rea
 - If you want to keep me talking about something try with Harry Potter ⚡
 - I really like anime 🇯🇵
 
-### 📈 Stats
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=andresvd21)](https://github.com/anuraghazra/github-readme-stats)
-
 ### 🧰 Working tools
 
 <div>
